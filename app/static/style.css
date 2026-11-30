@@ -1,0 +1,20 @@
+:root { color-scheme: light dark; --bg:#fff; --fg:#1b1b1b; --muted:#5b5b5b; --line:#cfd4d9; --accent:#0b6b4f; --urgent:#b3261e; --refer:#b25e00; --monitor:#8a6d00; --ok:#0b6b4f; }
+@media (prefers-color-scheme: dark) { :root { --bg:#121212; --fg:#f0f0f0; --muted:#a8a8a8; --line:#3a3f44; --accent:#4cc79e; --urgent:#ff8a80; --refer:#ffb74d; --monitor:#ffd54f; --ok:#4cc79e; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.45 system-ui, sans-serif; padding-top:env(safe-area-inset-top); padding-bottom:env(safe-area-inset-bottom); }
+main { max-width:560px; margin:0 auto; padding:16px; }
+header { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+h1 { font-size:1.3rem; margin:0; }
+h2 { font-size:1.05rem; }
+label { display:block; margin:10px 0; }
+label span { display:block; font-size:.9rem; color:var(--muted); margin-bottom:2px; }
+label.row { display:flex; gap:8px; align-items:center; } label.row span { margin:0; color:var(--fg); }
+input[type=number], input[type=text], input[type=password], select { width:100%; padding:10px; font-size:1rem; border:1px solid var(--line); border-radius:8px; background:var(--bg); color:var(--fg); }
+fieldset { border:1px solid var(--line); border-radius:8px; margin:12px 0; }
+fieldset label { margin:6px 0; display:flex; gap:8px; align-items:center; } fieldset label span { margin:0; color:var(--fg); }
+button { width:100%; padding:12px; font-size:1rem; border:0; border-radius:8px; background:var(--accent); color:#fff; font-weight:600; }
+#banner { padding:12px; border-radius:8px; font-weight:700; margin:16px 0 8px; border:2px solid var(--line); }
+#banner.urgent { border-color:var(--urgent); color:var(--urgent); } #banner.refer { border-color:var(--refer); color:var(--refer); }
+#banner.monitor { border-color:var(--monitor); color:var(--monitor); } #banner.none { border-color:var(--ok); color:var(--ok); }
+pre { white-space:pre-wrap; font:inherit; }
+.note { color:var(--muted); font-size:.9rem; }

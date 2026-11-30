@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LishoBora AI</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>LishoBora AI</h1>
+    <select id="lang" aria-label="Language"><option value="en">English</option><option value="sw">Kiswahili</option></select>
+  </header>
+  <p class="note" id="intro"></p>
+  <form id="f" autocomplete="off">
+    <label><span data-k="age"></span><input id="age" type="number" step="0.1" min="0" max="59.99" required></label>
+    <label><span data-k="sex"></span><select id="sex"><option value="M"></option><option value="F"></option></select></label>
+    <label><span data-k="weight"></span><input id="weight" type="number" step="0.1" min="1" max="30" required></label>
+    <label><span data-k="height"></span><input id="height" type="number" step="0.1" min="40" max="125" required></label>
+    <label><span data-k="muac"></span><input id="muac" type="number" step="0.1" min="5" max="25"></label>
+    <label class="row"><input id="oedema" type="checkbox"><span data-k="oedema"></span></label>
+    <label><span data-k="appetite"></span><select id="appetite"><option value="good"></option><option value="poor"></option></select></label>
+    <fieldset><legend data-k="signs"></legend><div id="signs"></div></fieldset>
+    <label><span data-k="question"></span><input id="question" type="text" maxlength="300"></label>
+    <label><span data-k="key"></span><input id="key" type="password"></label>
+    <button type="submit" data-k="submit"></button>
+  </form>
+  <section id="out" hidden>
+    <div id="banner"></div>
+    <ul id="alerts"></ul>
+    <h2 data-k="advice"></h2>
+    <pre id="text"></pre>
+    <p id="qnote" class="note"></p>
+    <p id="z" class="note"></p>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
