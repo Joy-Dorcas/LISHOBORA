@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+kb/raw/*
+!kb/raw/.gitkeep
+kb/index/
+train/adapter/
+eval/out_*.jsonl
+eval/ratings*.csv
+*.zip

@@ -1,0 +1,12 @@
+.git
+__pycache__
+*.pyc
+tests
+eval
+train
+tools
+data
+docs
+cases.csv
+.env
+kb/raw
